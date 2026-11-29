@@ -114,7 +114,7 @@ Agent工程岗位对标-大厂技术专家与负责人要什么
 | 安全、合规、沙箱、多租户 | [身份链与工具安全](../agent/智能体的身份链与工具安全.md)、[人机协同](../agent/Agent人机协同-从头部智能体看审批与权限设计.md) | 部分：合规和多租户没有 |
 | 稳定性、高并发、分布式 | A 轨的 java、C 轨的架构 | 有底子；没有"Agent 服务的稳定性"专题 |
 | 推理、量化、蒸馏 | [推理与部署篇](../推理与部署/自托管LLM推理-vLLM与SGLang.md) | 部分：量化与蒸馏没有 |
-| 框架：LangChain、Spring AI、Dify、扣子 | [ReAct 与 LangGraph](../agent/ReAct与LangGraph工程实践.md)、多智能体篇的框架决策表 | 部分：没有框架专题 |
+| 框架：LangChain、Spring AI、Dify、扣子 | [框架与平台选型](../agent/Agent框架与平台选型-LangGraph、各家SDK与低代码平台.md)；[ReAct 与 LangGraph](../agent/ReAct与LangGraph工程实践.md)；多智能体篇的框架决策表 | 成文 |
 | 微调、强化学习、多模态 | 无 | 缺口 |
 | 数据闭环：评测集、轨迹数据 | 无 | 缺口 |
 | 团队管理、技术规划、跨团队、商业化 | 无 | 缺口（负责人层） |
