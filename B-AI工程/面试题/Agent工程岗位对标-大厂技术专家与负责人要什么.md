@@ -105,6 +105,7 @@ Agent工程岗位对标-大厂技术专家与负责人要什么
 | MCP | [MCP 入门](../脚手架设计/MCP协议入门-原理、安全与第一个Server.md)、[MCP 企业落地](../agent/MCP协议与企业落地.md) | 成文；A2A 只有一句 |
 | 记忆 | [记忆系统](../上下文工程/Agent记忆系统-从会话状态到跨会话记忆.md) | 成文 |
 | 多智能体、工作流编排 | [多智能体编排](../agent/多智能体编排与框架选型.md)、[范式全景](../agent/Agent范式全景-workflow与agent的边界.md) | 成文 |
+| 任务拆解与规划（Plan-and-Execute、重规划） | [任务规划](../agent/Agent任务规划-Plan-and-Execute、重规划与反思.md)、[范式全景](../agent/Agent范式全景-workflow与agent的边界.md) | 成文 |
 | RAG | [rag 五篇](../rag/)（含[工程进阶](../rag/RAG工程进阶-文档解析、知识库更新与评测.md)） | 成文 |
 | 提示词 | [系统提示词工程](../prompt/系统提示词工程-从财务诊断说起.md)、[Few-shot 与思维链](../prompt/Few-shot与思维链.md) | 成文 |
 | 成本 | [提示词缓存](../上下文工程/提示词缓存-让重复的上下文变便宜.md)、评测篇的成本一节 | 成文 |
